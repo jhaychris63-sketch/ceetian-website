@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/jpg" href="Paraluman.jpg.jpg">
+        <title>Document</title>
+    </head>
+    <body>
+        <form action="index.php" method="POST" enctype="multipart/form-data">
+
+            <h1><div style="background-color:lightblue;">Login Form</div></h1>
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="max 15 characters" minlength="6" maxlength="15" required>
+            <br>
+            <label for="password">password</label>
+            <input type="password" id="password" name="password" placeholder="your password" minlength="6" maxlength="6" required>
+            <br>
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="jhaychris@example.com" required maxlength="30">
+
+            <label for="phone">Phone:</label>
+            <input type="phone"id="phone" name="phone" placeholder="123-456-7890" required maxlength="20" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+
+            <label for="birthdate">birthdate:</label>
+            <input type="date" id="birthdate" name="birthdate" required><br>
+
+            <label for="quantity">quantity</label>
+            <input type="number" id="quantity" name="quantity" min="1" max="10" required><br>
+
+            <label for="Mr">Mr</label>
+            <input type="radio" id="Mr" name="title" value="Mr" required>
+            <label for="Ms">Ms</label>
+            <input type="radio" id="Ms" name="title" value="Ms" required>
+            <label for="PhD">PhD</label>    
+            <input type="radio" id="PhD" name="title" value="PhD" required>
+            <label for="payment">payment</label>
+            <select id="payment" name="payment" required>
+                <option value="visa">visa</option>
+                <option value="metrobank">metrobank</option>
+                <option value="paypal">paypal</option>
+
+            </select><br>
+
+            <label for="subscribe">Subscribe</label>
+            <input type="checkbox" id="subscribe" name="subscribe"><br>
+            
+            <label for="comment">comment</label>
+            <textarea id="comment" name="comment" rows="4" cols="25"></textarea>
+            <label for="file">file</label>
+            <input type="file"id="file" name="file" accept="image/png, image/jpeg"><br>
+            <br>
+            <input type="submit">
+            <br>
+            <input type="reset">
+
+         
+        </form>
+    </body>
+</html>
